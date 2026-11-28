@@ -1,4 +1,21 @@
 (() => {
+  // Light / Dark theme toggle (matches app.familygiftregistry.app)
+  const root = document.documentElement;
+  const savedTheme = localStorage.getItem("fgl-theme");
+  const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+
+  if (savedTheme === "dark" || (!savedTheme && prefersDark)) {
+    root.classList.add("dark");
+  }
+
+  const themeToggle = document.querySelector("[data-theme-toggle]");
+  if (themeToggle) {
+    themeToggle.addEventListener("click", () => {
+      const isDark = root.classList.toggle("dark");
+      localStorage.setItem("fgl-theme", isDark ? "dark" : "light");
+    });
+  }
+
   // Mobile navigation toggle
   const navToggle = document.querySelector(".nav-toggle");
   const siteNav = document.getElementById("primary-nav");
@@ -15,12 +32,6 @@
         navToggle.setAttribute("aria-expanded", "false");
       });
     });
-  }
-
-  // Dynamic footer year
-  const yearEl = document.querySelector("[data-current-year]");
-  if (yearEl) {
-    yearEl.textContent = String(new Date().getFullYear());
   }
 
   // Print / Save as PDF button on the Privacy Policy page
@@ -45,7 +56,7 @@
           link.classList.toggle("active", link.getAttribute("href") === activeId);
         });
       },
-      { rootMargin: "-96px 0px -70% 0px", threshold: 0 }
+      { rootMargin: "-90px 0px -70% 0px", threshold: 0 }
     );
 
     sections.forEach((section) => observer.observe(section));
