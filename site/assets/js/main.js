@@ -61,4 +61,78 @@
 
     sections.forEach((section) => observer.observe(section));
   }
+
+  // Zero-dependency EN/FR/ES/DE landing page language switcher (synced from Family-Gift-Manager)
+  const SUPPORTED_LANGS = ["en", "fr", "es", "de"];
+  const langSelects = Array.from(document.querySelectorAll("[data-lang-select]"));
+  let cachedLocales = null;
+
+  async function loadLandingLocales() {
+    if (cachedLocales) return cachedLocales;
+    const res = await fetch("/assets/data/landing-content.json", { cache: "no-cache" });
+    if (!res.ok) throw new Error("Could not load landing translations");
+    const json = await res.json();
+    cachedLocales = json.locales || {};
+    return cachedLocales;
+  }
+
+  async function applyLanguage(lang, persist) {
+    const clean = SUPPORTED_LANGS.includes(lang) ? lang : "en";
+    if (persist) {
+      try {
+        localStorage.setItem("fgl-lang", clean);
+      } catch {
+        // ignore storage restrictions
+      }
+    }
+    langSelects.forEach((sel) => {
+      if (sel.value !== clean) sel.value = clean;
+    });
+    document.documentElement.setAttribute("lang", clean);
+
+    // Static HTML is pre-baked in English; only fetch JSON when switching away from default EN
+    // (or switching back to EN after visiting another language)
+    if (clean === "en" && !cachedLocales) return;
+
+    try {
+      const locales = await loadLandingLocales();
+      const dict = locales[clean] || locales.en;
+      if (!dict) return;
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (key && dict[key]) {
+          el.textContent = dict[key];
+        }
+      });
+      document.querySelectorAll("[data-i18n-content]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-content");
+        if (key && dict[key]) {
+          el.setAttribute("content", dict[key]);
+        }
+      });
+    } catch {
+      // Keep pre-rendered English HTML gracefully on any network error
+    }
+  }
+
+  if (langSelects.length > 0) {
+    let initialLang = "en";
+    try {
+      const saved = localStorage.getItem("fgl-lang");
+      if (saved && SUPPORTED_LANGS.includes(saved)) {
+        initialLang = saved;
+      }
+    } catch {
+      // ignore
+    }
+
+    langSelects.forEach((sel) => {
+      sel.value = initialLang;
+      sel.addEventListener("change", (e) => applyLanguage(e.target.value, true));
+    });
+
+    if (initialLang !== "en") {
+      applyLanguage(initialLang, false);
+    }
+  }
 })();
