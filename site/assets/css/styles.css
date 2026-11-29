@@ -1189,6 +1189,175 @@ tbody tr:last-child td {
   color: var(--primary-text);
 }
 
+/* Language Selector (EN / FR / ES / DE)
+   -------------------------------------------------------------------------- */
+
+.lang-select {
+  appearance: auto;
+  height: 36px;
+  padding: 0 0.55rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lang-select:hover {
+  border-color: var(--border-strong);
+}
+
+/* Sovereign UK Datacenter Spotlight (#uk-privacy)
+   -------------------------------------------------------------------------- */
+
+.uk-spotlight {
+  background: #0f172a;
+  color: #f8fafc;
+  border-top: 1px solid #1e293b;
+  border-bottom: 1px solid #1e293b;
+}
+
+.uk-top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.5rem 2rem;
+  margin-bottom: 2.25rem;
+}
+
+.uk-intro {
+  max-width: 680px;
+}
+
+.uk-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  color: #6ee7b7;
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.uk-intro h2 {
+  margin: 0.85rem 0 0.65rem;
+  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.uk-intro p {
+  margin: 0;
+  font-size: 0.96rem;
+  color: #cbd5e1;
+  line-height: 1.65;
+}
+
+.uk-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.uk-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.8rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.uk-badge-emerald { color: #a7f3d0; }
+.uk-badge-indigo { color: #c7d2fe; }
+.uk-badge-amber { color: #fde68a; }
+
+.uk-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.uk-card {
+  background: rgba(30, 41, 59, 0.72);
+  border: 1px solid rgba(51, 65, 85, 0.85);
+  border-radius: 16px;
+  padding: 1.25rem;
+}
+
+.uk-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.8rem;
+  border: 1px solid transparent;
+}
+
+.uk-icon-emerald { background: rgba(16, 185, 129, 0.15); border-color: rgba(52, 211, 153, 0.35); color: #6ee7b7; }
+.uk-icon-indigo { background: rgba(99, 102, 241, 0.16); border-color: rgba(129, 140, 248, 0.35); color: #a5b4fc; }
+.uk-icon-sky { background: rgba(14, 165, 233, 0.16); border-color: rgba(56, 189, 248, 0.35); color: #7dd3fc; }
+.uk-icon-purple { background: rgba(168, 85, 247, 0.16); border-color: rgba(192, 132, 252, 0.35); color: #d8b4fe; }
+
+.uk-card h3 {
+  margin: 0 0 0.45rem;
+  font-size: 0.94rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.uk-card p {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #cbd5e1;
+  line-height: 1.55;
+}
+
+/* FAQ Grid (#faq)
+   -------------------------------------------------------------------------- */
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.faq-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.35rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.faq-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.faq-card p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
 /* Responsive Breakpoints
    -------------------------------------------------------------------------- */
 
@@ -1198,12 +1367,14 @@ tbody tr:last-child td {
     gap: 2rem;
   }
 
-  .feature-grid {
+  .feature-grid,
+  .uk-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
   .steps-grid,
-  .roles-grid {
+  .roles-grid,
+  .faq-grid {
     grid-template-columns: 1fr;
   }
 
@@ -1247,7 +1418,8 @@ tbody tr:last-child td {
 }
 
 @media (max-width: 600px) {
-  .feature-grid {
+  .feature-grid,
+  .uk-grid {
     grid-template-columns: 1fr;
   }
 

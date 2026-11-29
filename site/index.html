@@ -4,7 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Family Gift Lists — Shared Family Wish Lists Without Spoilers</title>
-  <meta name="description" content="Organise Christmas, birthdays, and celebrations in one private family space. Let kids dream up wish lists while parents, grandparents, and relatives claim gifts, chip in together, and track budgets behind the scenes.">
+  <meta name="description" data-i18n-content="lpHeroSubtitle" content="Organise Christmas, birthdays, and celebrations for kids and adults alike in one private family space. Everyone builds their own spoiler-free wish list while family claim gifts, chip in together, and track budgets behind the scenes.">
+  <link rel="canonical" href="https://familygiftregistry.app/">
   <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
   <link rel="stylesheet" href="/assets/css/styles.css">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3736206982003666"
@@ -21,13 +22,20 @@
       </a>
 
       <nav id="primary-nav" class="site-nav" aria-label="Primary">
-        <a href="#features" class="nav-link">Features</a>
-        <a href="#how-it-works" class="nav-link">How It Works</a>
-        <a href="#roles" class="nav-link">For Every Member</a>
-        <a href="/privacy-policy" class="nav-link">Privacy Policy</a>
+        <a href="#features" class="nav-link" data-i18n="lpNavFeatures">Features</a>
+        <a href="#how-it-works" class="nav-link" data-i18n="lpNavHowItWorks">How It Works</a>
+        <a href="#roles" class="nav-link" data-i18n="lpNavRoles">For Every Member</a>
+        <a href="#uk-privacy" class="nav-link" data-i18n="lpNavPrivacy">UK Hosting &amp; Privacy</a>
+        <a href="/privacy-policy" class="nav-link" data-i18n="privacyPolicy">Privacy Policy</a>
       </nav>
 
       <div class="header-actions">
+        <select class="lang-select" data-lang-select aria-label="Language">
+          <option value="en">🇬🇧 EN</option>
+          <option value="fr">🇫🇷 FR</option>
+          <option value="es">🇪🇸 ES</option>
+          <option value="de">🇩🇪 DE</option>
+        </select>
         <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle light and dark theme">
           <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
@@ -36,8 +44,8 @@
             <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
           </svg>
         </button>
-        <a href="https://app.familygiftregistry.app/" class="btn btn-sm btn-ghost">Sign In</a>
-        <a href="https://app.familygiftregistry.app/" class="btn btn-sm btn-primary">Start Free</a>
+        <a href="https://app.familygiftregistry.app/login" class="btn btn-sm btn-ghost" data-i18n="signIn">Sign In</a>
+        <a href="https://app.familygiftregistry.app/register" class="btn btn-sm btn-primary" data-i18n="lpStartFreeBtn">Start Free</a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
           <span class="nav-toggle-bar"></span>
           <span class="nav-toggle-bar"></span>
@@ -53,31 +61,33 @@
         <div>
           <span class="hero-pill">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg>
-            Built for modern families &bull; Web, iOS &amp; Android
+            <span data-i18n="lpHeroBadge">Built for modern families • Web, iOS &amp; Android</span>
           </span>
-          <h1>Shared family wish lists without the spoilers or duplicate gifts.</h1>
-          <p class="hero-lead">
-            Organise Christmas, birthdays, and celebrations in one private family space. Let kids dream up wish lists while parents, grandparents, and relatives claim gifts, chip in together, and track budgets behind the scenes.
-          </p>
+          <h1 data-i18n="lpHeroTitle">Shared family wish lists without the spoilers or duplicate gifts.</h1>
+          <p class="hero-lead" data-i18n="lpHeroSubtitle">Organise Christmas, birthdays, and celebrations for kids and adults alike in one private family space. Everyone builds their own spoiler-free wish list while family claim gifts, chip in together, and track budgets behind the scenes.</p>
           <div class="hero-actions">
-            <a href="https://app.familygiftregistry.app/" class="btn btn-primary">
-              Create Your Free Family
+            <a href="https://app.familygiftregistry.app/register" class="btn btn-primary">
+              <span data-i18n="lpHeroPrimaryCta">Create Your Free Family</span>
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </a>
-            <a href="https://app.familygiftregistry.app/" class="btn btn-secondary">Sign In</a>
+            <a href="https://app.familygiftregistry.app/login" class="btn btn-secondary" data-i18n="signIn">Sign In</a>
           </div>
           <ul class="trust-list" aria-label="Key highlights">
             <li>
               <svg class="icon-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
-              Free for families
+              <span data-i18n="lpTrustFree">Free for families</span>
             </li>
             <li>
               <svg class="icon-purple" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
-              100% spoiler-free for kids
+              <span data-i18n="lpTrustSpoilerFree">100% spoiler-free for kids</span>
             </li>
             <li>
               <svg class="icon-indigo" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-              Private &amp; GDPR-safe
+              <span data-i18n="lpTrustPrivate">Private &amp; GDPR-safe</span>
+            </li>
+            <li>
+              <svg class="icon-emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg>
+              <span data-i18n="lpTrustUkHosted">🇬🇧 Sovereign UK Datacenter</span>
             </li>
           </ul>
         </div>
@@ -153,9 +163,9 @@
     <section id="features" class="section">
       <div class="container">
         <div class="section-heading">
-          <span class="eyebrow">Everything You Need</span>
-          <h2>Thoughtful tools for stress-free family gifting</h2>
-          <p>Replace messy group chats and spreadsheets with one calm app built for parents, relatives, and children.</p>
+          <span class="eyebrow" data-i18n="lpFeaturesEyebrow">Everything You Need</span>
+          <h2 data-i18n="lpFeaturesTitle">Thoughtful tools for stress-free family gifting</h2>
+          <p data-i18n="lpFeaturesSubtitle">Replace messy group chats and spreadsheets with one calm app built for parents, relatives, and children.</p>
         </div>
 
         <div class="feature-grid">
@@ -163,64 +173,64 @@
             <div class="icon-badge badge-purple" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
             </div>
-            <h3>Spoiler-Free &amp; Spoiler Guard</h3>
-            <p>Child accounts never see claims, secret notes, or surprise gifts. Parents get a 1-tap Spoiler Guard when browsing beside kids.</p>
+            <h3 data-i18n="lpFeat1Title">Spoiler-Free &amp; Spoiler Guard</h3>
+            <p data-i18n="lpFeat1Desc">Child accounts never see claims, secret notes, or surprise gifts. Parents get a 1-tap Spoiler Guard when browsing beside kids.</p>
           </article>
 
           <article class="feature-card">
             <div class="icon-badge badge-indigo" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17"/><path d="m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 16 6 6"/><circle cx="16" cy="9" r="2.9"/><circle cx="6" cy="5" r="3"/></svg>
             </div>
-            <h3>Group Gifting (&ldquo;Chip In&rdquo;)</h3>
-            <p>Split big-ticket gifts like bikes or consoles across family members with live progress bars and personal budget tracking.</p>
+            <h3 data-i18n="lpFeat2Title">Group Gifting &amp; Secret Santa Draws</h3>
+            <p data-i18n="lpFeat2Desc">Split big-ticket gifts across family members with live progress bars, or run a private Secret Santa name draw with spouse exclusions and budget caps.</p>
           </article>
 
           <article class="feature-card">
             <div class="icon-badge badge-amber" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
             </div>
-            <h3>Smart Link Auto-Fill &amp; Photos</h3>
-            <p>Paste any store link &mdash; or share straight from Chrome or Amazon on Android &mdash; to auto-fill title, price, notes, and product photos.</p>
+            <h3 data-i18n="lpFeat3Title">Browser Bookmarklet &amp; Link Auto-Fill</h3>
+            <p data-i18n="lpFeat3Desc">Save gifts in 1 click from any store with our Browser Bookmarklet, paste any product link, or share straight from Chrome &amp; Amazon on Android.</p>
           </article>
 
           <article class="feature-card">
             <div class="icon-badge badge-emerald" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>
             </div>
-            <h3>Expirable Guest Magic Links</h3>
-            <p>Share a secure, time-limited link with grandparents so they can browse and reserve gifts with just their name &mdash; no account needed.</p>
+            <h3 data-i18n="lpFeat4Title">Expirable Guest Magic Links</h3>
+            <p data-i18n="lpFeat4Desc">Share a secure, time-limited link with grandparents so they can browse and reserve gifts with just their name — no account needed.</p>
           </article>
 
           <article class="feature-card">
             <div class="icon-badge badge-teal" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg>
             </div>
-            <h3>Private Budgets &amp; Fairness</h3>
-            <p>Set personal budgets per child and celebration (Christmas, Birthdays, Hanukkah, Diwali, Eid &amp; more) with sibling balance indicators.</p>
+            <h3 data-i18n="lpFeat5Title">Private Budgets &amp; Fairness</h3>
+            <p data-i18n="lpFeat5Desc">Set personal budgets per child and celebration (Christmas, Birthdays, Hanukkah, Diwali, Eid &amp; more) with sibling balance indicators.</p>
           </article>
 
           <article class="feature-card">
             <div class="icon-badge badge-rose" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
             </div>
-            <h3>Secret Notes &amp; Duplicate Alerts</h3>
-            <p>Coordinate sizing or batteries in adult-only gift threads, log off-list surprises, and get instant duplicate-gift warnings.</p>
+            <h3 data-i18n="lpFeat6Title">Secret Notes &amp; Duplicate Alerts</h3>
+            <p data-i18n="lpFeat6Desc">Coordinate sizing or batteries in adult-only gift threads, log off-list surprises, and get instant duplicate-gift warnings.</p>
           </article>
 
           <article class="feature-card">
             <div class="icon-badge badge-red" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg>
             </div>
-            <h3>Santa Letters &amp; PDF Checklists</h3>
-            <p>Choose festive Santa Letter templates for kids to print and export ink-friendly shopping checklists for adults.</p>
+            <h3 data-i18n="lpFeat7Title">Santa Letters, Checklists &amp; Thank-You Lists</h3>
+            <p data-i18n="lpFeat7Desc">Print festive Santa Letters for kids, export ink-friendly shopping checklists, and print post-holiday Thank-You card lists grouped by giver.</p>
           </article>
 
           <article class="feature-card">
             <div class="icon-badge badge-sky" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
             </div>
-            <h3>Android App, iOS PWA &amp; Offline</h3>
-            <p>Lock with Fingerprint/PIN on Android, install to your iPhone home screen, and view saved lists even with zero shop signal.</p>
+            <h3 data-i18n="lpFeat8Title">Occasion Reminders, Android &amp; Offline PWA</h3>
+            <p data-i18n="lpFeat8Desc">Get gentle birthday &amp; celebration email reminders (earlier for relatives abroad), lock Android with Fingerprint/PIN, and browse offline in-store.</p>
           </article>
         </div>
       </div>
@@ -229,27 +239,27 @@
     <section id="how-it-works" class="section section-band">
       <div class="container">
         <div class="section-heading">
-          <span class="eyebrow">Simple 2-Minute Setup</span>
-          <h2>How Family Gift Lists works</h2>
+          <span class="eyebrow" data-i18n="lpHowEyebrow">Simple 2-Minute Setup</span>
+          <h2 data-i18n="lpHowTitle">How Family Gift Lists works</h2>
         </div>
 
         <div class="steps-grid">
           <article class="step-card">
             <span class="step-num">1</span>
-            <h3>Create your private family</h3>
-            <p>Pick your celebrations, currency, and add your children (with optional kid logins and helpful size hints).</p>
+            <h3 data-i18n="lpStep1Title">Create your private family</h3>
+            <p data-i18n="lpStep1Desc">Pick your celebrations, currency, and add your children (with optional kid logins and helpful size hints).</p>
           </article>
 
           <article class="step-card">
             <span class="step-num">2</span>
-            <h3>Build wish lists together</h3>
-            <p>Paste product links for instant auto-fill, upload photos, or let kids add their top wishes safely.</p>
+            <h3 data-i18n="lpStep2Title">Build wish lists together</h3>
+            <p data-i18n="lpStep2Desc">Paste product links for instant auto-fill, upload photos, or let kids add their top wishes safely.</p>
           </article>
 
           <article class="step-card">
             <span class="step-num">3</span>
-            <h3>Invite relatives &amp; shop calmly</h3>
-            <p>Send one-time family invites or expirable guest magic links so everyone reserves gifts with zero duplicates.</p>
+            <h3 data-i18n="lpStep3Title">Invite relatives &amp; shop calmly</h3>
+            <p data-i18n="lpStep3Desc">Send one-time family invites or expirable guest magic links so everyone reserves gifts with zero duplicates.</p>
           </article>
         </div>
       </div>
@@ -258,52 +268,138 @@
     <section id="roles" class="section">
       <div class="container">
         <div class="section-heading">
-          <span class="eyebrow">What to Expect When You Sign Up</span>
-          <h2>Tailored experiences for every member of the family</h2>
-          <p>Every account sees exactly what they need &mdash; and nothing that could spoil the surprise.</p>
+          <span class="eyebrow" data-i18n="lpRolesEyebrow">What to Expect When You Sign Up</span>
+          <h2 data-i18n="lpRolesTitle">Tailored experiences for every member of the family</h2>
+          <p data-i18n="lpRolesSubtitle">Every account sees exactly what they need — and nothing that could spoil the surprise.</p>
         </div>
 
         <div class="roles-grid">
           <article class="role-card role-emerald">
             <div class="role-header">
               <span class="role-emoji" aria-hidden="true">&#128104;&#8205;&#128105;&#8205;&#128103;&#8205;&#128102;</span>
-              <span class="role-badge">Full Control</span>
+              <span class="role-badge" data-i18n="lpRoleParentBadge">Full Control</span>
             </div>
-            <h3>Parents (Family Admin)</h3>
+            <h3 data-i18n="lpRoleParentTitle">Parents (Family Admin)</h3>
             <ul class="role-list">
-              <li>Manage children, celebrations, Santa Letter templates &amp; family invites</li>
-              <li>Toggle Spoiler Guard when browsing wish lists next to kids</li>
-              <li>Create expirable guest magic links &amp; approve family login requests</li>
-              <li>Track private per-child budgets &amp; overall sibling gift fairness</li>
+              <li data-i18n="lpRoleParentP1">Manage kids' lists, your own spoiler-free adult wish list, &amp; family invites</li>
+              <li data-i18n="lpRoleParentP2">Toggle Spoiler Guard when browsing wish lists next to kids</li>
+              <li data-i18n="lpRoleParentP3">Create expirable guest magic links &amp; approve family login requests</li>
+              <li data-i18n="lpRoleParentP4">Track private per-child budgets &amp; overall sibling gift fairness</li>
             </ul>
           </article>
 
           <article class="role-card role-indigo">
             <div class="role-header">
               <span class="role-emoji" aria-hidden="true">&#128117;</span>
-              <span class="role-badge">Zero Friction</span>
+              <span class="role-badge" data-i18n="lpRoleRelativeBadge">Zero Friction</span>
             </div>
-            <h3>Grandparents &amp; Relatives</h3>
+            <h3 data-i18n="lpRoleRelativeTitle">Grandparents &amp; Relatives</h3>
             <ul class="role-list">
-              <li>Reserve gifts in 1 tap or chip in together on larger presents</li>
-              <li>Use Secret Notes to coordinate batteries, sizing, or wrapping</li>
-              <li>Log off-list surprises so nobody else buys the same thing</li>
-              <li>Print a tidy Shopping Checklist &amp; view lists offline in-store</li>
+              <li data-i18n="lpRoleRelativeP1">Join multiple families with one login, reserve gifts in 1 tap, or chip in together</li>
+              <li data-i18n="lpRoleRelativeP2">Use Secret Notes to coordinate batteries, sizing, or wrapping</li>
+              <li data-i18n="lpRoleRelativeP3">Log off-list surprises so nobody else buys the same thing</li>
+              <li data-i18n="lpRoleRelativeP4">Print a tidy Shopping Checklist &amp; view lists offline in-store</li>
             </ul>
           </article>
 
           <article class="role-card role-amber">
             <div class="role-header">
               <span class="role-emoji" aria-hidden="true">&#129490;</span>
-              <span class="role-badge">100% Spoiler-Free</span>
+              <span class="role-badge" data-i18n="lpRoleChildBadge">100% Spoiler-Free</span>
             </div>
-            <h3>Children</h3>
+            <h3 data-i18n="lpRoleChildTitle">Children</h3>
             <ul class="role-list">
-              <li>Add wishes with links, photos, and priority stars (Top Wish!)</li>
-              <li>Never see who reserved a gift, secret adult notes, or blind surprises</li>
-              <li>Print their own festive Letter to Santa or Birthday Wish List</li>
-              <li>Ad-free, safe, and simple to use on any phone or tablet</li>
+              <li data-i18n="lpRoleChildP1">Add wishes with links, photos, and priority stars (Top Wish!)</li>
+              <li data-i18n="lpRoleChildP2">Never see who reserved a gift, secret adult notes, or blind surprises</li>
+              <li data-i18n="lpRoleChildP3">Print their own festive Letter to Santa or Birthday Wish List</li>
+              <li data-i18n="lpRoleChildP4">Ad-free, safe, and simple to use on any phone or tablet</li>
             </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="uk-privacy" class="section uk-spotlight">
+      <div class="container">
+        <div class="uk-top">
+          <div class="uk-intro">
+            <span class="uk-eyebrow">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg>
+              <span data-i18n="lpUkEyebrow">Built &amp; Hosted in the United Kingdom</span>
+            </span>
+            <h2 data-i18n="lpUkTitle">Your family's memories belong in a private vault — not a US ad-tech cloud.</h2>
+            <p data-i18n="lpUkSubtitle">Unlike US-hosted gift registries funded by retail tracking, Family Gift Lists runs in our own sovereign United Kingdom datacenter under strict UK &amp; EU GDPR protections.</p>
+          </div>
+          <div class="uk-badges">
+            <span class="uk-badge uk-badge-emerald">🇬🇧 <span data-i18n="lpUkBadge1">Own UK Datacenter</span></span>
+            <span class="uk-badge uk-badge-indigo">🛡️ <span data-i18n="lpUkBadge2">UK &amp; EU GDPR Native</span></span>
+            <span class="uk-badge uk-badge-amber">🚫 <span data-i18n="lpUkBadge3">Zero Data Selling</span></span>
+          </div>
+        </div>
+
+        <div class="uk-grid">
+          <article class="uk-card">
+            <div class="uk-icon uk-icon-emerald" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg>
+            </div>
+            <h3 data-i18n="lpUkP1Title">Sovereign UK Infrastructure</h3>
+            <p data-i18n="lpUkP1Desc">Hosted on our own dedicated UK servers — your children's names, birthdays, and wish lists stay safely in the UK.</p>
+          </article>
+
+          <article class="uk-card">
+            <div class="uk-icon uk-icon-indigo" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3 data-i18n="lpUkP2Title">Strict Family Isolation</h3>
+            <p data-i18n="lpUkP2Desc">Every family space is ring-fenced with database Row-Level Security (RLS) and one-way encrypted passwords.</p>
+          </article>
+
+          <article class="uk-card">
+            <div class="uk-icon uk-icon-sky" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+            </div>
+            <h3 data-i18n="lpUkP3Title">1-Click Export &amp; Delete</h3>
+            <p data-i18n="lpUkP3Desc">Download a clean JSON copy of your data or permanently delete your account anytime inside the app — no hoops to jump through.</p>
+          </article>
+
+          <article class="uk-card">
+            <div class="uk-icon uk-icon-purple" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+            </div>
+            <h3 data-i18n="lpUkP4Title">Kid-Safe &amp; Ad-Free</h3>
+            <p data-i18n="lpUkP4Desc">Child logins never see ads, tracking pixels, secret adult notes, or who reserved a present.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow" data-i18n="lpFaqEyebrow">Why Families Switch</span>
+          <h2 data-i18n="lpFaqTitle">Built for real UK &amp; European families</h2>
+          <p data-i18n="lpFaqSubtitle">Everything families wish older US gift apps did — without the clutter or grandparent login headaches.</p>
+        </div>
+
+        <div class="faq-grid">
+          <article class="faq-card">
+            <h3 data-i18n="lpFaq1Q">Do grandparents or relatives have to create an account?</h3>
+            <p data-i18n="lpFaq1A">Not at all! Send an expirable Guest Magic Link over WhatsApp or email and they can browse and reserve gifts with just their name — or request a full family login whenever they're ready.</p>
+          </article>
+
+          <article class="faq-card">
+            <h3 data-i18n="lpFaq2Q">Where is our family's data stored?</h3>
+            <p data-i18n="lpFaq2A">Exclusively in our own sovereign datacenter in the United Kingdom, built from day one for UK &amp; EU GDPR compliance. We never sell family data, and you can export or permanently delete your account in one click.</p>
+          </article>
+
+          <article class="faq-card">
+            <h3 data-i18n="lpFaq3Q">How do you keep budgets private and avoid duplicate presents?</h3>
+            <p data-i18n="lpFaq3A">Every parent and relative gets their own private per-child and per-occasion budgets, live duplicate-gift warnings, off-list surprise logging, and Group Gifting ('Chip In') — all completely hidden from kids.</p>
+          </article>
+
+          <article class="faq-card">
+            <h3 data-i18n="lpFaq4Q">Does it support European currencies and languages?</h3>
+            <p data-i18n="lpFaq4A">Yes! Switch seamlessly between English, French, Spanish, and German, use GBP, EUR, USD, CAD, AUD, or NZD, and even get earlier international posting reminders for relatives living abroad.</p>
           </article>
         </div>
       </div>
@@ -312,14 +408,14 @@
     <section class="cta-wrap">
       <div class="container">
         <div class="cta-banner">
-          <h2>Ready for calm, spoiler-free celebrations?</h2>
-          <p>Create your private family space in under two minutes &mdash; free for parents, relatives, and kids.</p>
+          <h2 data-i18n="lpCtaTitle">Ready for calm, spoiler-free celebrations?</h2>
+          <p data-i18n="lpCtaSubtitle">Create your private family space in under two minutes — free for parents, relatives, and kids.</p>
           <div class="cta-actions">
-            <a href="https://app.familygiftregistry.app/" class="btn btn-white">
-              Create Your Free Family
+            <a href="https://app.familygiftregistry.app/register" class="btn btn-white">
+              <span data-i18n="lpHeroPrimaryCta">Create Your Free Family</span>
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </a>
-            <a href="https://app.familygiftregistry.app/" class="btn btn-glass">Sign In</a>
+            <a href="https://app.familygiftregistry.app/login" class="btn btn-glass" data-i18n="signIn">Sign In</a>
           </div>
         </div>
       </div>
@@ -331,12 +427,18 @@
       <div class="footer-left">
         <img src="/assets/img/favicon.svg" alt="" class="footer-logo" width="24" height="24">
         <span class="footer-brand">Family Gift Lists</span>
-        <span>&bull; Private family wish lists &amp; budgets</span>
+        <span>&bull; <span data-i18n="lpFooterTagline">Private family wish lists &amp; budgets</span></span>
       </div>
       <div class="footer-right">
-        <span>Isolated family data &bull; Zero ads for children</span>
-        <a href="/privacy-policy">Privacy Policy</a>
+        <span data-i18n="lpFooterPrivacy">🇬🇧 Sovereign UK Datacenter • GDPR-native • Zero ads for kids</span>
+        <a href="/privacy-policy" data-i18n="privacyPolicy">Privacy Policy</a>
         <a href="mailto:privacy@familygiftregistry.app">Contact Support</a>
+        <select class="lang-select" data-lang-select aria-label="Language">
+          <option value="en">🇬🇧 English</option>
+          <option value="fr">🇫🇷 Français</option>
+          <option value="es">🇪🇸 Español</option>
+          <option value="de">🇩🇪 Deutsch</option>
+        </select>
       </div>
     </div>
   </footer>
