@@ -14,20 +14,23 @@ __SITE_ADDRESS__ {
 		-Server
 	}
 
-	# Clean URL aliases for the Privacy Policy (useful for Google Play / AdMob / AdSense)
-	@privacyAlias path /privacy /privacy/ /privacy-policy /privacy-policy/
-	rewrite @privacyAlias /privacy-policy.html
-
 	# Read-only Blog (SSR HTML, RSS, Sitemap & Media served by local FastAPI on loopback)
 	handle /blog* {
 		reverse_proxy 127.0.0.1:8001
 	}
 
-	# Long cache for static assets
-	@static path /assets/*
-	header @static Cache-Control "public, max-age=86400"
+	# Static website routes (mutually exclusive with /blog*)
+	handle {
+		# Clean URL aliases for the Privacy Policy (useful for Google Play / AdMob / AdSense)
+		@privacyAlias path /privacy /privacy/ /privacy-policy /privacy-policy/
+		rewrite @privacyAlias /privacy-policy.html
 
-	file_server
+		# Long cache for static assets
+		@static path /assets/*
+		header @static Cache-Control "public, max-age=86400"
+
+		file_server
+	}
 
 	handle_errors {
 		@404 expression {http.error.status_code} == 404

@@ -109,18 +109,18 @@ git -C "${INSTALL_DIR}" reset --hard "origin/${BRANCH}"
 chown -R root:"${SERVICE_GROUP}" "${INSTALL_DIR}/site" "${INSTALL_DIR}/config" "${INSTALL_DIR}/scripts"
 chmod -R g+rX "${INSTALL_DIR}/site" "${INSTALL_DIR}/config" "${INSTALL_DIR}/scripts"
 
-# 3. Sync Caddyfile template upgrades (e.g. /blog* loopback reverse proxy) safely if missing
+# 3. Sync Caddyfile template upgrades (e.g. /blog* loopback reverse proxy) safely if different
 CADDYFILE_PATH="/etc/family-gift-manager/Caddyfile"
 if [[ -f "${CADDYFILE_PATH}" ]] && [[ -f "${INSTALL_DIR}/config/Caddyfile.template" ]]; then
-  if ! grep -q "handle /blog\*" "${CADDYFILE_PATH}"; then
-    EXISTING_ADDR="$(awk '/^[^[:space:]#{]/ && /\{/ && $1 != "{" { print $1; exit }' "${CADDYFILE_PATH}")"
-    if [[ -n "${EXISTING_ADDR}" ]]; then
-      echo "[fgm-update] Adding /blog* loopback proxy to ${CADDYFILE_PATH} (${EXISTING_ADDR})..."
-      TMP_CADDY="$(mktemp)"
-      sed \
-        -e "s|__SITE_ADDRESS__|${EXISTING_ADDR}|g" \
-        -e "s|__SITE_ROOT__|${INSTALL_DIR}/site|g" \
-        "${INSTALL_DIR}/config/Caddyfile.template" > "${TMP_CADDY}"
+  EXISTING_ADDR="$(awk '/^[^[:space:]#{]/ && /\{/ && $1 != "{" { print $1; exit }' "${CADDYFILE_PATH}")"
+  if [[ -n "${EXISTING_ADDR}" ]]; then
+    TMP_CADDY="$(mktemp)"
+    sed \
+      -e "s|__SITE_ADDRESS__|${EXISTING_ADDR}|g" \
+      -e "s|__SITE_ROOT__|${INSTALL_DIR}/site|g" \
+      "${INSTALL_DIR}/config/Caddyfile.template" > "${TMP_CADDY}"
+    if ! cmp -s "${TMP_CADDY}" "${CADDYFILE_PATH}"; then
+      echo "[fgm-update] Updating ${CADDYFILE_PATH} from Caddyfile.template (${EXISTING_ADDR})..."
       if caddy validate --config "${TMP_CADDY}" --adapter caddyfile >/dev/null 2>&1; then
         cp -a "${CADDYFILE_PATH}" "${CADDYFILE_PATH}.bak.$(date -u +%Y%m%d-%H%M%S)"
         mv "${TMP_CADDY}" "${CADDYFILE_PATH}"
@@ -130,6 +130,8 @@ if [[ -f "${CADDYFILE_PATH}" ]] && [[ -f "${INSTALL_DIR}/config/Caddyfile.templa
         rm -f "${TMP_CADDY}"
         echo "[fgm-update] Warning: skipped Caddyfile auto-update (validation failed); keeping existing Caddyfile." >&2
       fi
+    else
+      rm -f "${TMP_CADDY}"
     fi
   fi
 fi
