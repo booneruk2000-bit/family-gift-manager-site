@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>International &amp; Domestic Gift Posting Cutoff Calculator — Family Gift Lists</title>
+  <meta name="description" content="Calculate recommended domestic and international last-post dates for Christmas, birthdays, Hanukkah, Diwali, Eid, and more across the UK, Europe, US, Canada, Australia, and New Zealand.">
+  <link rel="canonical" href="https://familygiftregistry.app/tools/shipping-cutoff-calculator/">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=0.23.1-2">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3736206982003666"
+       crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "International & Domestic Gift Posting Cutoff Calculator",
+    "url": "https://familygiftregistry.app/tools/shipping-cutoff-calculator/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" },
+    "description": "Estimate safe domestic and international gift mailing cutoffs for Christmas, birthdays, and family celebrations."
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand" aria-label="Family Gift Lists Home">
+        <img src="/assets/img/favicon.svg" alt="" class="brand-logo" width="36" height="36">
+        <span>Family Gift Lists</span>
+      </a>
+      <nav id="primary-nav" class="site-nav" aria-label="Primary">
+        <a href="/#features" class="nav-link">Features</a>
+        <a href="/#how-it-works" class="nav-link">How It Works</a>
+        <a href="/tools/" class="nav-link active">Free Tools</a>
+        <a href="/guides/" class="nav-link">Guides</a>
+        <a href="/about/" class="nav-link">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle light and dark theme">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+        <a href="https://app.familygiftregistry.app/login" class="btn btn-sm btn-ghost">Sign In</a>
+        <a href="https://app.familygiftregistry.app/register" class="btn btn-sm btn-primary">Start Free</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+          <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="policy-page">
+    <section class="policy-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/tools/">Free Tools</a> <span>/</span> <span>Gift Posting Cutoff Calculator</span></div>
+        <span class="eyebrow">📮 UK, Europe, North America &amp; Oceania</span>
+        <h1>International &amp; Domestic Gift Posting Cutoff Calculator</h1>
+        <p class="policy-subtitle">
+          Mailing presents to relatives across town or across an ocean? Pick your country, the recipient's country, and the celebration date to calculate a stress-free recommended last posting date.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width: 880px;">
+        <div class="tool-box">
+          <div class="tool-grid">
+            <div class="tool-field">
+              <label for="sc-from">Where are you posting from?</label>
+              <select id="sc-from" class="tool-select"></select>
+            </div>
+            <div class="tool-field">
+              <label for="sc-to">Where does the recipient live?</label>
+              <select id="sc-to" class="tool-select"></select>
+            </div>
+          </div>
+
+          <div class="tool-grid">
+            <div class="tool-field">
+              <label for="sc-occasion">Celebration or Occasion</label>
+              <select id="sc-occasion" class="tool-select">
+                <option value="Christmas">🎄 Christmas (25 December)</option>
+                <option value="Birthday">🎂 Birthday / Custom Date</option>
+                <option value="Sinterklaas">🎁 St. Nicholas Day / Sinterklaas</option>
+                <option value="Three_Kings">👑 Three Kings' Day (6 January)</option>
+                <option value="Hanukkah">🕎 Hanukkah</option>
+                <option value="Diwali">🪔 Diwali</option>
+                <option value="Eid_al_Fitr">🌙 Eid al-Fitr</option>
+                <option value="Lunar_New_Year">🧧 Lunar New Year</option>
+              </select>
+            </div>
+            <div class="tool-field" id="sc-date-wrap">
+              <label for="sc-date">Target Celebration Date</label>
+              <input type="date" id="sc-date" class="tool-input">
+            </div>
+          </div>
+
+          <div id="sc-result" class="tool-result">
+            <div class="cutoff-hero">
+              <div class="cutoff-stat">
+                <div class="cutoff-stat-label">Recommended Last Post</div>
+                <div class="cutoff-stat-value" id="sc-last-post">—</div>
+              </div>
+              <div class="cutoff-stat">
+                <div class="cutoff-stat-label">Recommended Lead Time</div>
+                <div class="cutoff-stat-value" id="sc-lead-days">—</div>
+              </div>
+              <div class="cutoff-stat">
+                <div class="cutoff-stat-label">Route Type</div>
+                <div class="cutoff-stat-value" id="sc-route-type">—</div>
+              </div>
+            </div>
+            <p id="sc-carrier-note" style="margin: 0 0 0.5rem; font-size: 0.92rem; color: var(--text-secondary);"></p>
+            <p id="sc-customs-note" style="margin: 0; font-size: 0.84rem; color: var(--text-muted);"></p>
+          </div>
+        </div>
+
+        <div class="guide-cta-box" style="margin-bottom: 2rem;">
+          <h3>Get Automatic Posting Reminders &amp; Calendar Cutoffs for Your Whole Family</h3>
+          <p>
+            Inside <strong>Family Gift Lists</strong>, every relative sets their own home country once. The app automatically shows earlier international posting countdowns for relatives abroad and lets you subscribe to a private <code>.ics</code> family calendar with every birthday and last-post date.
+          </p>
+          <div class="tool-actions">
+            <a href="https://app.familygiftregistry.app/register" class="btn btn-primary btn-sm">Start Free Family Space →</a>
+            <a href="/guides/international-gift-posting-dates/" class="btn btn-secondary btn-sm">Read Full International Posting Guide</a>
+          </div>
+        </div>
+
+        <article class="policy-content article-body">
+          <h2>How We Estimate Safe Posting Lead Times</h2>
+          <p>
+            Official postal deadlines announced each November are usually the absolute final day a tracked parcel can leave the depot — leaving zero margin for customs checks, winter storms, or out-of-stock delays. Our calculator adds a sensible safety buffer depending on three factors:
+          </p>
+          <ul>
+            <li><strong>Domestic routes (4–7 days):</strong> Standard tracked postal services such as Royal Mail, Colissimo, DHL Paket, USPS Ground, Canada Post, or AusPost.</li>
+            <li><strong>Same-continent international routes (10–14 days):</strong> Cross-border shipping within Europe or between the US and Canada, allowing for customs declarations (CN22/CN23) where applicable.</li>
+            <li><strong>Intercontinental routes (14–21 days):</strong> Long-haul airmail between Europe, North America, and Australia/New Zealand, especially during peak December volume.</li>
+          </ul>
+          <div class="callout callout-warn">
+            <p><strong>Tip for relatives living abroad:</strong> Ordering directly from a local online store in the recipient's country (for example, ordering from a UK retailer when posting to London from Canada) often saves £15–£35 in postage, avoids customs delays, and cuts delivery time down to 2–3 days.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <img src="/assets/img/favicon.svg" alt="" class="footer-logo" width="24" height="24">
+        <span class="footer-brand">Family Gift Lists</span>
+        <span>&bull; Private family wish lists &amp; budgets</span>
+      </div>
+      <div class="footer-right">
+        <span>🇬🇧 Sovereign UK Datacenter • GDPR-native • Zero ads for kids</span>
+        <a href="/tools/">Free Tools</a>
+        <a href="/guides/">Guides</a>
+        <a href="/about/">About</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/contact/">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js?v=0.23.1" defer></script>
+  <script>
+    (() => {
+      const COUNTRIES = {
+        UK: { name: "🇬🇧 United Kingdom", zone: "EUROPE", lead: 5, xmasDay: 18, carrier: "Royal Mail Tracked / UK Courier" },
+        IE: { name: "🇮🇪 Ireland", zone: "EUROPE", lead: 5, xmasDay: 18, carrier: "An Post / DPD Ireland" },
+        FR: { name: "🇫🇷 France", zone: "EUROPE", lead: 5, xmasDay: 17, carrier: "La Poste Colissimo / Chronopost" },
+        DE: { name: "🇩🇪 Germany", zone: "EUROPE", lead: 5, xmasDay: 17, carrier: "DHL Paket / Hermes" },
+        ES: { name: "🇪🇸 Spain", zone: "EUROPE", lead: 6, xmasDay: 16, carrier: "Correos / SEUR" },
+        IT: { name: "🇮🇹 Italy", zone: "EUROPE", lead: 6, xmasDay: 16, carrier: "Poste Italiane / BRT" },
+        NL: { name: "🇳🇱 Netherlands", zone: "EUROPE", lead: 4, xmasDay: 18, carrier: "PostNL / DHL" },
+        US: { name: "🇺🇸 United States", zone: "NORTH_AMERICA", lead: 6, xmasDay: 17, carrier: "USPS Ground Advantage / UPS" },
+        CA: { name: "🇨🇦 Canada", zone: "NORTH_AMERICA", lead: 7, xmasDay: 15, carrier: "Canada Post / Purolator" },
+        AU: { name: "🇦🇺 Australia", zone: "OCEANIA", lead: 7, xmasDay: 14, carrier: "Australia Post Standard" },
+        NZ: { name: "🇳🇿 New Zealand", zone: "OCEANIA", lead: 6, xmasDay: 15, carrier: "NZ Post" },
+      };
+
+      const MOVEABLE = {
+        Hanukkah: ["2026-12-05", "2027-12-25", "2028-12-13", "2029-12-02"],
+        Diwali: ["2026-11-08", "2027-10-29", "2028-10-17", "2029-11-05"],
+        Eid_al_Fitr: ["2026-03-20", "2027-03-09", "2028-02-26", "2029-02-14"],
+        Lunar_New_Year: ["2026-02-17", "2027-02-06", "2028-01-26", "2029-02-13"],
+      };
+
+      const fromSel = document.getElementById("sc-from");
+      const toSel = document.getElementById("sc-to");
+      const occSel = document.getElementById("sc-occasion");
+      const dateInput = document.getElementById("sc-date");
+
+      Object.entries(COUNTRIES).forEach(([code, meta]) => {
+        fromSel.add(new Option(meta.name, code));
+        toSel.add(new Option(meta.name, code));
+      });
+      fromSel.value = "UK";
+      toSel.value = "US";
+
+      function nextDateForOccasion(occ, toCode) {
+        const now = new Date();
+        const todayStr = now.toISOString().slice(0, 10);
+        const y = now.getFullYear();
+        if (occ === "Christmas") {
+          const cand = `${y}-12-25`;
+          return cand >= todayStr ? cand : `${y + 1}-12-25`;
+        }
+        if (occ === "Three_Kings") {
+          const cand = `${y}-01-06`;
+          return cand >= todayStr ? cand : `${y + 1}-01-06`;
+        }
+        if (occ === "Sinterklaas") {
+          const day = toCode === "NL" ? "05" : "06";
+          const cand = `${y}-12-${day}`;
+          return cand >= todayStr ? cand : `${y + 1}-12-${day}`;
+        }
+        if (MOVEABLE[occ]) {
+          const match = MOVEABLE[occ].find((d) => d >= todayStr);
+          return match || MOVEABLE[occ][MOVEABLE[occ].length - 1];
+        }
+        const in30 = new Date(now.getTime() + 30 * 86400000);
+        return in30.toISOString().slice(0, 10);
+      }
+
+      function formatNiceDate(d) {
+        return d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
+      }
+
+      function recalc() {
+        const fromCode = fromSel.value;
+        const toCode = toSel.value;
+        const occ = occSel.value;
+        const fromMeta = COUNTRIES[fromCode];
+        const toMeta = COUNTRIES[toCode];
+
+        if (!dateInput.value) {
+          dateInput.value = nextDateForOccasion(occ, toCode);
+        }
+        const target = new Date(dateInput.value + "T12:00:00");
+        if (Number.isNaN(target.getTime())) return;
+
+        const isPeakDec = target.getMonth() === 11;
+        let leadDays = fromMeta.lead;
+        let routeLabel = "Domestic";
+        let customsNote = "No customs forms required for domestic post. Book tracked delivery during peak holiday weeks.";
+
+        if (fromCode !== toCode) {
+          if (fromMeta.zone === toMeta.zone) {
+            leadDays = isPeakDec ? 13 : 10;
+            routeLabel = "Regional Int'l";
+            customsNote = "Allow extra time for border/customs screening (CN22 form for non-EU/UK parcels). Consider ordering from a local retailer in the destination country.";
+          } else {
+            leadDays = isPeakDec ? 19 : 14;
+            routeLabel = "Intercontinental";
+            customsNote = "Long-haul international route: attach a clear CN22/CN23 customs label describing contents as 'Gift' with item values, or ship direct from a local store in the destination country.";
+          }
+        } else if (occ === "Christmas") {
+          const xmasTarget = new Date(target.getFullYear(), 11, fromMeta.xmasDay, 12);
+          leadDays = Math.max(fromMeta.lead, Math.round((target - xmasTarget) / 86400000));
+        }
+
+        const cutoff = new Date(target.getTime() - leadDays * 86400000);
+        document.getElementById("sc-last-post").textContent = formatNiceDate(cutoff);
+        document.getElementById("sc-lead-days").textContent = `${leadDays} days before`;
+        document.getElementById("sc-route-type").textContent = routeLabel;
+        document.getElementById("sc-carrier-note").textContent =
+          `Typical service from ${fromMeta.name} to ${toMeta.name}: ${fromMeta.carrier}. Aim to hand over or drop off your parcel on or before ${formatNiceDate(cutoff)} for a ${formatNiceDate(target)} celebration.`;
+        document.getElementById("sc-customs-note").textContent = customsNote;
+      }
+
+      occSel.addEventListener("change", () => {
+        if (occSel.value !== "Birthday") {
+          dateInput.value = nextDateForOccasion(occSel.value, toSel.value);
+        }
+        recalc();
+      });
+      fromSel.addEventListener("change", recalc);
+      toSel.addEventListener("change", () => {
+        if (occSel.value === "Sinterklaas") {
+          dateInput.value = nextDateForOccasion("Sinterklaas", toSel.value);
+        }
+        recalc();
+      });
+      dateInput.addEventListener("change", recalc);
+
+      dateInput.value = nextDateForOccasion(occSel.value, toSel.value);
+      recalc();
+    })();
+  </script>
+</body>
+</html>
