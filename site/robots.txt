@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://familygiftregistry.app/sitemap.xml
+Sitemap: https://familygiftregistry.app/blog/sitemap.xml

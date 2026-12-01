@@ -18,6 +18,11 @@ __SITE_ADDRESS__ {
 	@privacyAlias path /privacy /privacy/ /privacy-policy /privacy-policy/
 	rewrite @privacyAlias /privacy-policy.html
 
+	# Read-only Blog (SSR HTML, RSS, Sitemap & Media served by local FastAPI on loopback)
+	handle /blog* {
+		reverse_proxy 127.0.0.1:8001
+	}
+
 	# Long cache for static assets
 	@static path /assets/*
 	header @static Cache-Control "public, max-age=86400"
