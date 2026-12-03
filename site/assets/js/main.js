@@ -116,23 +116,39 @@
   }
 
   if (langSelects.length > 0) {
-    let initialLang = "en";
-    try {
-      const saved = localStorage.getItem("fgl-lang");
-      if (saved && SUPPORTED_LANGS.includes(saved)) {
-        initialLang = saved;
-      }
-    } catch {
-      // ignore
-    }
+    const path = (window.location.pathname || "/").replace(/index\.html$/, "");
+    const isLocalizedLanding =
+      path === "/" || path === "/fr/" || path === "/es/" || path === "/de/" || path === "/fr" || path === "/es" || path === "/de";
+    const docLang = (document.documentElement.getAttribute("lang") || "en").slice(0, 2).toLowerCase();
+    const pageLang = SUPPORTED_LANGS.includes(docLang) ? docLang : "en";
 
     langSelects.forEach((sel) => {
-      sel.value = initialLang;
-      sel.addEventListener("change", (e) => applyLanguage(e.target.value, true));
+      sel.value = pageLang;
+      sel.addEventListener("change", (e) => {
+        const nextLang = SUPPORTED_LANGS.includes(e.target.value) ? e.target.value : "en";
+        try {
+          localStorage.setItem("fgl-lang", nextLang);
+        } catch {
+          // ignore storage restrictions
+        }
+        if (isLocalizedLanding) {
+          const targetPath = nextLang === "en" ? "/" : `/${nextLang}/`;
+          if (targetPath !== path) {
+            window.location.href = targetPath + (window.location.hash || "");
+            return;
+          }
+        }
+        applyLanguage(nextLang, true);
+      });
     });
 
-    if (initialLang !== "en") {
-      applyLanguage(initialLang, false);
+    if (isLocalizedLanding) {
+      // Keep the pre-rendered URL language intact (important for SEO & direct links to /fr/, /es/, /de/)
+      try {
+        localStorage.setItem("fgl-lang", pageLang);
+      } catch {
+        // ignore
+      }
     }
   }
 })();
