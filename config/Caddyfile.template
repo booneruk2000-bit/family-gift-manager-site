@@ -25,9 +25,9 @@ __SITE_ADDRESS__ {
 		@privacyAlias path /privacy /privacy/ /privacy-policy /privacy-policy/
 		rewrite @privacyAlias /privacy-policy.html
 
-		# Long cache for static assets
+		# Long cache for static assets (cache-busted via ?v=<version> on CSS/JS)
 		@static path /assets/*
-		header @static Cache-Control "public, max-age=86400"
+		header @static Cache-Control "public, max-age=2592000"
 
 		file_server
 	}
