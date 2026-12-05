@@ -158,6 +158,9 @@
             window.location.href = targetPath + (window.location.hash || "");
             return;
           }
+        } else if (nextLang !== "en") {
+          window.location.href = `/${nextLang}/`;
+          return;
         }
         applyLanguage(nextLang, true);
       });
