@@ -949,27 +949,38 @@ h1, h2, h3 {
   background: linear-gradient(135deg, rgba(16, 185, 129, 0.09) 0%, transparent 55%, rgba(20, 184, 166, 0.09) 100%);
   border-bottom: 1px solid var(--border);
   padding: 3rem 0 2.5rem;
+  text-align: center;
+}
+
+.policy-hero .breadcrumb {
+  justify-content: center;
 }
 
 .policy-hero h1 {
   font-size: clamp(2rem, 3.6vw, 2.75rem);
-  margin-bottom: 0.6rem;
+  max-width: 24ch;
+  margin: 0 auto 0.65rem;
 }
 
 .policy-subtitle {
-  margin: 0 0 1.25rem;
+  margin: 0 auto 1.25rem;
   color: var(--text-secondary);
   font-size: 1.02rem;
-  max-width: 65ch;
+  max-width: 64ch;
 }
 
 .policy-meta {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: 0.75rem 1.5rem;
   font-size: 0.88rem;
   color: var(--text-secondary);
+}
+
+.policy-hero .hero-actions {
+  justify-content: center;
 }
 
 .policy-layout {
@@ -1854,8 +1865,9 @@ html.dark .uk-spotlight {
 .blog-pill-bar {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 0.5rem;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.75rem;
 }
 
 .blog-pill {
