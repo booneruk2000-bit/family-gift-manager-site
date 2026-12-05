@@ -62,6 +62,27 @@
     sections.forEach((section) => observer.observe(section));
   }
 
+  // Highlight "Features" nav link green on homepage when selected (#features) or scrolled past hero
+  const featuresNavLink = document.querySelector('.site-nav a.nav-link[href="#features"]');
+  const featuresSection = document.getElementById("features");
+  if (featuresNavLink && featuresSection) {
+    const syncFeaturesActive = () => {
+      if (window.location.hash === "#features") {
+        featuresNavLink.classList.add("active");
+        return;
+      }
+      const rect = featuresSection.getBoundingClientRect();
+      const inOrPastFeatures = rect.top <= 120 && rect.bottom > 80;
+      featuresNavLink.classList.toggle("active", inOrPastFeatures);
+    };
+    featuresNavLink.addEventListener("click", () => {
+      featuresNavLink.classList.add("active");
+    });
+    window.addEventListener("hashchange", syncFeaturesActive);
+    window.addEventListener("scroll", syncFeaturesActive, { passive: true });
+    syncFeaturesActive();
+  }
+
   // Zero-dependency EN/FR/ES/DE landing page language switcher (synced from Family-Gift-Manager)
   const SUPPORTED_LANGS = ["en", "fr", "es", "de"];
   const langSelects = Array.from(document.querySelectorAll("[data-lang-select]"));
