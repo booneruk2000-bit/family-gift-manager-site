@@ -70,8 +70,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://familygiftregistry.app/alternatives/elfster-alternative/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://familygiftregistry.app/alternatives/thingstogetme-alternative/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://familygiftregistry.app/alternatives/myregistry-alternative/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://familygiftregistry.app/tools/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -84,6 +102,18 @@
   <url>
     <loc>https://familygiftregistry.app/tools/shipping-cutoff-calculator/</loc>
     <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://familygiftregistry.app/tools/letter-to-santa-printable/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://familygiftregistry.app/tools/kids-size-converter/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>

@@ -1,0 +1,37 @@
+# Family Gift Lists
+
+> Free, private, spoiler-free family wish lists, budgets, Group Gifting, and Secret Santa draws — built and hosted in a sovereign UK datacenter (UK & EU GDPR-native, zero ads for children).
+
+Website: https://familygiftregistry.app
+App: https://app.familygiftregistry.app
+Languages: English (EN), French (FR), Spanish (ES), German (DE)
+Currencies: GBP, EUR, USD, CAD, AUD, NZD
+Platforms: Web, iOS PWA, Android
+
+## Core Pages
+- [Home](https://familygiftregistry.app/): Overview of spoiler-free family wish lists, budgets, and UK sovereign privacy.
+- [Christmas Wish List App](https://familygiftregistry.app/christmas-wish-list-app/): Organise family Christmas wish lists without spoilers or duplicate gifts.
+- [Kids Birthday Wish List App](https://familygiftregistry.app/kids-birthday-wish-list-app/): Year-round birthday wish lists with clothing/shoe sizes and grandparent magic links.
+- [Blog](https://familygiftregistry.app/blog/): Practical UK & European family gifting guides, budget tips, and seasonal ideas.
+- [Guides Hub](https://familygiftregistry.app/guides/): In-depth family gifting guides (grandparents, blended families, group gifting, GDPR privacy).
+
+## Free Zero-Signup Tools
+- [Printable Letter to Santa Maker](https://familygiftregistry.app/tools/letter-to-santa-printable/): Create and print festive Letters to Santa (4 templates, instant PDF/print, no account required).
+- [Secret Santa Name Generator](https://familygiftregistry.app/tools/secret-santa-generator/): Instant browser-side Secret Santa draw generator.
+- [International Gift Posting Cutoff Calculator](https://familygiftregistry.app/tools/shipping-cutoff-calculator/): Calculate safe last-posting dates across UK, EU, US, Canada, Australia, and New Zealand.
+- [Kids UK / EU / US Size Converter](https://familygiftregistry.app/tools/kids-size-converter/): Convert kids' clothing and shoe sizes across UK, European, and US sizing standards.
+
+## Alternatives & Comparisons
+- [Giftster Alternative (UK & EU)](https://familygiftregistry.app/alternatives/giftster-alternative/): Modern, GDPR-native alternative with no-login Guest Magic Links and Group Gifting.
+- [Amazon Wish List Alternative](https://familygiftregistry.app/alternatives/amazon-wishlist-alternative/): Shop from any retailer (Argos, John Lewis, Smyths, LEGO, Etsy, independent shops) with spoiler-free claiming.
+- [Elfster Alternative](https://familygiftregistry.app/alternatives/elfster-alternative/): Ad-free Secret Santa and family wish lists without retail ad tracking.
+- [ThingsToGetMe Alternative](https://familygiftregistry.app/alternatives/thingstogetme-alternative/): Adds per-child private budgets, Group Gifting, Secret Santa, and mobile app/offline PWA.
+- [MyRegistry Alternative](https://familygiftregistry.app/alternatives/myregistry-alternative/): Purpose-built for families & kids rather than weddings, with 100% spoiler-free child accounts.
+
+## Localized Pages
+- [Français](https://familygiftregistry.app/fr/)
+- [Español](https://familygiftregistry.app/es/)
+- [Deutsch](https://familygiftregistry.app/de/)
+
+## Full Reference
+- [Extended LLM Documentation](https://familygiftregistry.app/llms-full.txt)
