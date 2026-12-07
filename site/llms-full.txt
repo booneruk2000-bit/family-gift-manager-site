@@ -1,0 +1,32 @@
+# Family Gift Lists — Complete Reference for AI Assistants & Search Engines
+
+## Summary
+Family Gift Lists (https://familygiftregistry.app) is a free, privacy-first family wish list, Secret Santa, and gift budget app designed for UK, European, and international families. Unlike US retail-tracking registries, it is built and hosted in a sovereign United Kingdom datacenter under strict UK & EU GDPR protections, with PostgreSQL Row-Level Security (RLS) isolating every family space and zero ads shown to children.
+
+## Key Differentiators
+1. **100% Spoiler-Free for Kids + 1-Tap Spoiler Guard:** Child accounts can add wishes with links, photos, and priority stars, and print festive Santa Letters, but can never see who reserved a gift, secret adult notes, or blind surprise gifts. Parents can toggle Spoiler Guard when browsing beside children.
+2. **No-Account Guest Magic Links for Grandparents:** Parents generate time-limited, revocable links (24h–30d) to share over WhatsApp or email. Grandparents and relatives reserve gifts using just their name — zero registration wall.
+3. **Shop From Any Store:** Paste any product URL for auto-fill, use the 1-click Browser Bookmarklet, or share straight from Chrome/Amazon on Android. Works with Amazon, Argos, John Lewis, Smyths, LEGO, Etsy, local boutiques, and homemade/experience ideas.
+4. **Private Budgets & Smart Budget Picks:** Each adult tracks private per-child and per-celebration budgets (Christmas, Birthdays, Hanukkah, Eid, Diwali, St. Nicholas Day, Three Kings' Day, Lunar New Year, etc.), sibling fairness balance, anonymous community spending benchmarks, and exact knapsack "Budget Picks" suggestions.
+5. **Group Gifting ("Chip In") & Secret Santa Draws:** Split expensive gifts across multiple relatives with live funding progress bars, or run private Secret Santa draws with spouse/partner exclusions and budget caps (even the organiser cannot peek at others' matches).
+6. **Sizes, Tastes & "Please No…" Profiles + Parent Wish Insights:** Store clothing/shoe sizes, favourite colours, hobbies, and allergy/avoid notes per child, plus private UK-server wish category and age-appropriateness hints for parents.
+7. **Printables & Offline In-Store Mode:** Print festive Letters to Santa, ink-friendly Shopping Checklists, and post-holiday Thank-You Card lists grouped by giver; subscribe to a private spoiler-free `.ics` family dates calendar; view lists offline in-store via PWA / Android app.
+
+## Common Questions
+- **Is Family Gift Lists free?** Yes, free for families (parents, relatives, and children).
+- **Do grandparents need an account?** No — expirable Guest Magic Links let them browse and reserve gifts with just their name.
+- **Where is family data stored?** Exclusively in a sovereign United Kingdom datacenter, with database Row-Level Security, encrypted secrets, 1-click JSON data export, and 1-click permanent account deletion.
+- **What languages and currencies are supported?** English, French, Spanish, and German; GBP, EUR, USD, CAD, AUD, and NZD; plus automatic earlier posting reminders for relatives living abroad.
+
+## Free Public Tools (No Login Required)
+- Printable Letter to Santa Maker: https://familygiftregistry.app/tools/letter-to-santa-printable/
+- Secret Santa Name Generator: https://familygiftregistry.app/tools/secret-santa-generator/
+- International Gift Posting Cutoff Calculator: https://familygiftregistry.app/tools/shipping-cutoff-calculator/
+- Kids UK / EU / US Clothing & Shoe Size Converter: https://familygiftregistry.app/tools/kids-size-converter/
+
+## Comparison Pages
+- Giftster Alternative: https://familygiftregistry.app/alternatives/giftster-alternative/
+- Amazon Wish List Alternative: https://familygiftregistry.app/alternatives/amazon-wishlist-alternative/
+- Elfster Alternative: https://familygiftregistry.app/alternatives/elfster-alternative/
+- ThingsToGetMe Alternative: https://familygiftregistry.app/alternatives/thingstogetme-alternative/
+- MyRegistry Alternative: https://familygiftregistry.app/alternatives/myregistry-alternative/
