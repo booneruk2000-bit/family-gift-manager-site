@@ -175,4 +175,41 @@
       }
     }
   }
+
+  // Cookie-free first-party pageview beacon (zero PII, zero cookies; covers static pages + /blog/)
+  try {
+    const qs = new URLSearchParams(window.location.search || "");
+    const nt = qs.get("notrack");
+    if (nt === "1" || nt === "true") {
+      localStorage.setItem("fgl_notrack", "1");
+    } else if (nt === "0" || nt === "false") {
+      localStorage.removeItem("fgl_notrack");
+    }
+    const host = (window.location.hostname || "").toLowerCase();
+    const isLocal = !host || host === "localhost" || host === "127.0.0.1" || host.endsWith(".local");
+    const excluded =
+      localStorage.getItem("fgl_notrack") === "1" ||
+      Boolean(localStorage.getItem("superadmin_token"));
+    if (!isLocal && !excluded) {
+      const payload = JSON.stringify({
+        site: "marketing",
+        path: window.location.pathname || "/",
+        referrer: document.referrer || "",
+        utm_source: (qs.get("utm_source") || "").slice(0, 64),
+      });
+      const endpoint = "https://api.familygiftregistry.app/api/analytics/pageview";
+      if (navigator.sendBeacon) {
+        navigator.sendBeacon(endpoint, new Blob([payload], { type: "text/plain" }));
+      } else {
+        fetch(endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "text/plain" },
+          body: payload,
+          keepalive: true,
+        }).catch(() => {});
+      }
+    }
+  } catch {
+    // never affect page rendering
+  }
 })();
